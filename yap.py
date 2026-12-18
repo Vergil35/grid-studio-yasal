@@ -57,7 +57,7 @@ GIZLILIK_TR = [
         "Uygulamayı sildiğinde tüm proje verileri de silinir.",
     ]]),
     ("Reklamlar (Google AdMob)", [
-        "Ücretsiz sürümde günlük dışa aktarma hakkın bitince, istersen kısa bir ödüllü reklam izleyerek bir dışa aktarma hakkı daha kazanabilirsin. Reklam yalnız sen bu düğmeye bastığında gösterilir; uygulamada başka reklam yoktur. Pro sahiplerine hiç reklam gösterilmez.",
+        "Ücretsiz sürümde günün ilk 3 kaydetme veya paylaşmasında, kayıttan önce kısa ve geçilebilir bir geçiş reklamı gösterilebilir (uygulamayı kurduğun gün gösterilmez; iki reklam arasında en az 1 dakika olur). Günlük hakkın bitince, istersen kısa bir ödüllü reklam izleyerek resmi hemen kaydedebilirsin. Reklamlar yalnız kaydetme ve paylaşma sırasında gösterilir. Pro sahiplerine hiç reklam gösterilmez.",
         "Reklamları Google AdMob sunar. Reklamlar kişiselleştirilmemiş olarak istenir ve uygulama seni başka şirketlerin uygulama ve sitelerinde izlemek için izin istemez (App Tracking Transparency kullanılmaz). Reklam gösterilirken Google'ın Mobil Reklamlar SDK'sı, reklamı sunmak, ölçmek, kötüye kullanımı önlemek ve hataları gidermek için şu bilgileri toplayabilir:",
         [
             "Cihaz tanımlayıcıları (ör. uygulamaya özel tanımlayıcı; reklam tanımlayıcısı izinsiz kullanılmaz),",
@@ -68,7 +68,7 @@ GIZLILIK_TR = [
         f"Bu veriler Google tarafından işlenir ve bize kişisel olarak ulaşmaz. Ayrıntılar: Google Gizlilik Politikası {a(G_GIZLILIK)}, Google'ın iş ortağı uygulamalardan gelen bilgileri nasıl kullandığı {a(G_ORTAK)}, Google Mobil Reklamlar SDK'sı veri beyanı {a(G_ADMOB)}.",
     ]),
     ("Satın almalar", ["Grid Studio Pro (aylık ya da yıllık abonelik veya tek seferlik ömür boyu satın alma) Apple App Store üzerinden satın alınır. Ödeme bilgilerini biz görmeyiz ve saklamayız. Satın almanın geçerli olup olmadığı cihazında, mağazaya sorularak kontrol edilir. Apple'ın bu işlemlerde işlediği bilgiler Apple'ın gizlilik politikasına tabidir."]),
-    ("Çocuklar", ["Uygulama kimseden, çocuklar dahil, kişisel veri toplamaz. Ödüllü reklamlar kişiselleştirilmemiş olarak istenir."]),
+    ("Çocuklar", ["Uygulama kimseden, çocuklar dahil, kişisel veri toplamaz. Reklamlar kişiselleştirilmemiş olarak istenir."]),
     ("Değişiklikler", ["Bu politika değişirse güncel metin bu sayfada yayımlanır ve tarih yenilenir."]),
     ("İletişim", ["Sorular ve hata bildirimleri için App Store'daki uygulama sayfasında yer alan geliştirici bağlantılarını kullanabilirsin."]),
 ]
@@ -76,7 +76,7 @@ GIZLILIK_TR = [
 # ---------------- Kullanım şartları (TR) ----------------
 SARTLAR_TR = [
     ("Uygulama", ["Grid Studio; ressamlar ve çizerler için fotoğrafı ya da tuvali kusursuz kare ızgaraya böler, renk paleti çıkarır, kare kare çalışmayı ve aktarmayı kolaylaştırır. Uygulamayı kullanarak bu şartları kabul etmiş olursun."]),
-    ("Ücretsiz kullanım", ["Izgara, ölçü, palet ve kare kare çalışma ücretsizdir. Ücretsiz sürümde günde 3 dışa aktarma hakkı vardır; istersen ödüllü bir reklam izleyerek bir hak daha kazanabilirsin."]),
+    ("Ücretsiz kullanım", ["Izgara, ölçü, palet ve kare kare çalışma ücretsizdir. Ücretsiz sürümde günde 3 dışa aktarma hakkı vardır; kayıtlardan önce kısa bir reklam gösterilebilir; hak bitince istersen bir ödüllü reklam izleyerek kaydetmeye devam edebilirsin."]),
     ("Grid Studio Pro", [[
         f"Pro şunları açar: {PRO_TR}.",
         "Seçenekler: aylık abonelik, yıllık abonelik ve tek seferlik ömür boyu satın alma. Güncel fiyat satın almadan önce uygulamada mağazadan okunarak gösterilir.",
@@ -101,7 +101,7 @@ PRIVACY_EN = [
         "Deleting the app deletes all project data.",
     ]]),
     ("Ads (Google AdMob)", [
-        "In the free version, when your daily exports run out you can choose to watch a short rewarded ad to earn one more export. An ad is shown only when you tap that button; there are no other ads in the app. Pro owners never see ads.",
+        "In the free version, a short skippable interstitial ad may be shown before your first 3 saves or shares of the day (never on the day you install the app, and at least 1 minute apart). When your daily exports run out you can choose to watch a short rewarded ad to save the image right away. Ads are shown only while saving or sharing. Pro owners never see ads.",
         "Ads are served by Google AdMob. Ads are requested as non-personalised, and the app never asks permission to track you across other companies' apps and websites (App Tracking Transparency is not used). While an ad is shown, the Google Mobile Ads SDK may collect the following to deliver and measure ads, prevent fraud and fix problems:",
         [
             "device identifiers (e.g. an app-scoped identifier; the advertising identifier is not used without permission),",
@@ -112,14 +112,14 @@ PRIVACY_EN = [
         f"This data is processed by Google and never reaches us personally. Details: Google Privacy Policy {a(G_GIZLILIK)}, how Google uses information from partner apps {a(G_ORTAK)}, Google Mobile Ads SDK data disclosure {a(G_ADMOB)}.",
     ]),
     ("Purchases", ["Grid Studio Pro (monthly or yearly subscription, or a one-time lifetime purchase) is bought through the Apple App Store. We never see or store your payment details. Purchase status is checked on your device with the store. Information Apple processes is covered by Apple's privacy policy."]),
-    ("Children", ["The app collects no personal data from anyone, including children. Rewarded ads are requested as non-personalised."]),
+    ("Children", ["The app collects no personal data from anyone, including children. Ads are requested as non-personalised."]),
     ("Changes", ["If this policy changes, the updated text is published on this page with a new date."]),
     ("Contact", ["For questions or bug reports, please use the developer links on the app's App Store page."]),
 ]
 
 TERMS_EN = [
     ("The app", ["Grid Studio divides a photo or canvas into a perfect square grid for painters and artists, extracts colour palettes and helps you work and transfer square by square. By using the app you accept these terms."]),
-    ("Free use", ["Grids, measurements, palettes and square-by-square work are free. The free version includes 3 exports per day; you can earn one more by watching an optional rewarded ad."]),
+    ("Free use", ["Grids, measurements, palettes and square-by-square work are free. The free version includes 3 exports per day, and a short ad may be shown before those saves; after that you can choose to watch a rewarded ad to keep saving."]),
     ("Grid Studio Pro", [[
         f"Pro unlocks {PRO_EN}.",
         "Options: monthly subscription, yearly subscription and a one-time lifetime purchase. The current price is read from the store and shown in the app before you buy.",

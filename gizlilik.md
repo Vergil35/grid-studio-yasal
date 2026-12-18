@@ -16,7 +16,7 @@ Grid Studio'da hesap, kayıt ya da sunucu yoktur. Açtığın fotoğraflar, PDF'
 
 ## Reklamlar (Google AdMob)
 
-Ücretsiz sürümde günlük dışa aktarma hakkın bitince, istersen kısa bir ödüllü reklam izleyerek bir dışa aktarma hakkı daha kazanabilirsin. Reklam yalnız sen bu düğmeye bastığında gösterilir; uygulamada başka reklam yoktur. Pro sahiplerine hiç reklam gösterilmez.
+Ücretsiz sürümde günün ilk 3 kaydetme veya paylaşmasında, kayıttan önce kısa ve geçilebilir bir geçiş reklamı gösterilebilir (uygulamayı kurduğun gün gösterilmez; iki reklam arasında en az 1 dakika olur). Günlük hakkın bitince, istersen kısa bir ödüllü reklam izleyerek resmi hemen kaydedebilirsin. Reklamlar yalnız kaydetme ve paylaşma sırasında gösterilir. Pro sahiplerine hiç reklam gösterilmez.
 
 Reklamları Google AdMob sunar. Reklamlar kişiselleştirilmemiş olarak istenir ve uygulama seni başka şirketlerin uygulama ve sitelerinde izlemek için izin istemez (App Tracking Transparency kullanılmaz). Reklam gösterilirken Google'ın Mobil Reklamlar SDK'sı, reklamı sunmak, ölçmek, kötüye kullanımı önlemek ve hataları gidermek için şu bilgileri toplayabilir:
 
@@ -33,7 +33,7 @@ Grid Studio Pro (aylık ya da yıllık abonelik veya tek seferlik ömür boyu sa
 
 ## Çocuklar
 
-Uygulama kimseden, çocuklar dahil, kişisel veri toplamaz. Ödüllü reklamlar kişiselleştirilmemiş olarak istenir.
+Uygulama kimseden, çocuklar dahil, kişisel veri toplamaz. Reklamlar kişiselleştirilmemiş olarak istenir.
 
 ## Değişiklikler
 

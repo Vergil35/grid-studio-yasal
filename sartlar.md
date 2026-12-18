@@ -10,7 +10,7 @@ Grid Studio; ressamlar ve çizerler için fotoğrafı ya da tuvali kusursuz kare
 
 ## Ücretsiz kullanım
 
-Izgara, ölçü, palet ve kare kare çalışma ücretsizdir. Ücretsiz sürümde günde 3 dışa aktarma hakkı vardır; istersen ödüllü bir reklam izleyerek bir hak daha kazanabilirsin.
+Izgara, ölçü, palet ve kare kare çalışma ücretsizdir. Ücretsiz sürümde günde 3 dışa aktarma hakkı vardır; kayıtlardan önce kısa bir reklam gösterilebilir; hak bitince istersen bir ödüllü reklam izleyerek kaydetmeye devam edebilirsin.
 
 ## Grid Studio Pro
 
